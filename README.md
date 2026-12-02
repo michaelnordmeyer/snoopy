@@ -88,6 +88,7 @@ Snoopy can detect the following items:
   * YUI3
 * Font Embedding (Techniques)
   * Adobe Fonts
+  * Bunny Fonts
   * Cufon
   * Google Fonts
   * sIFR

@@ -618,6 +618,10 @@ var Sniffer = (function() {
           return !!window.Typekit
         }
       }],
+      'Bunny Fonts': [{
+        type: 'text',
+        test: /<link [^>]+fonts\.bunny\.net/i
+      }],
       'Cufon': [{
         type: 'custom',
         test: function() {
