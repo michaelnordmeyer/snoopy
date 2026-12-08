@@ -154,6 +154,7 @@ Snoopy can detect the following items:
   * Woopra
   * WordPress Stats
   * WP Statistics
+  * Yandex Metrica
 * Web Feeds
   * Atom
   * JSON

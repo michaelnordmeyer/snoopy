@@ -1212,6 +1212,12 @@ var Sniffer = (function() {
         test: function() {
           return !!window.WP_Statistics_Tracker_Object;
         }
+      }],
+      'Yandex Metrica': [{
+        type: 'custom',
+        test: function() {
+          return !!window.ym;
+        }
       }]
     }
   };
